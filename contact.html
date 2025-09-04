@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Recommendation Voyage Charles Binette</title>
+        <link rel="stylesheet" href="./travel_recommendation.css">
+    </head>
+    <body>
+        <header>
+            <img src="./images/logo.png" alt="Logo company" href="./index.html" id="header_logo"/>
+            <nav>
+                <a href="./index.html">Home</a>
+                <a href="./about.html">About us</a>
+                <a href="./contact.html">Contact Us</a>
+            </nav>
+            <form id=" searchBar" class="hidden">
+                <input type="text">
+                <button type="submit" id="btn_search">Search</button>
+                <button type="button" id="btn_clear">Clear</button>
+            </form>
+        </header>
+        <main>
+            <div id="sidebar">
+                <div class="white_line"></div>
+                <img src="./images/facebook.png" alt="facebook-logo" class="socials">
+                <img src="./images/twitter.png" alt="X-logo" class="socials">
+                <img src="./images/instagram.png" alt="instagram-logo" class="socials">
+                <img src="./images/youtube.png" alt="youtube logo" class="socials">
+            </div>
+            <section class="flex_row">
+                <div>
+                    <h1>CONTACT US</h1>
+                    <p>Get in touch</p>
+                </div>
+                <div>
+                    <form id="contact">
+                        <label for="name">Name</label>
+                        <input  type="text" name="name" id="contact_name" placeholder="Your name here...">
+                        <label for="email">Email</label>
+                        <input type="email" name="email" id="contact_email" placeholder="Example@email.com" required>
+                        <label for="message">Message</label>
+                        <textarea rows="5" cols="40" name="message" id="contact_message" placeholder="Enter your message here..."></textarea>
+                        <button type="submit" id="contact_submit">Submit</button>
+                    </form>
+                </div>
+            </section>   
+        </main>
+        <footer>
+            <p>@MADE BY CHARLES BINETTE - 2025</p>
+        </footer>
+
+        <script src="./travel_recommendation.js"></script>
+    </body>
+</html>
